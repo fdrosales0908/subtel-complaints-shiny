@@ -1,0 +1,5 @@
+data/
+*.xlsx
+rsconnect/
+.Rproj.user/
+.Rhistory
